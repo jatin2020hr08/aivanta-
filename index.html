@@ -28,3 +28,32 @@ document.getElementById('empty').style.display=count?'none':'block';
 </script>
 </body>
 </html>
+<div class="card"><div class="emoji">📄</div><h3>AI PDF</h3><p>Find tools for working with PDF documents.</p><span class="tag">Coming soon</span></div>
+</div>
+<p id="empty" style="display:none;text-align:center;margin-top:25px;color:#b3bdd0">No tools found.</p>
+</section>
+
+<section class="about" id="about">
+<h2 class="section-title">About Aivanta</h2>
+<p>Aivanta is a platform designed to help people discover useful artificial intelligence tools in one convenient place. Our goal is to make AI easier to explore and understand.</p>
+</section>
+
+<footer>
+<p>© 2026 Aivanta. All rights reserved.</p>
+<p style="margin-top:12px"><a href="#about">About</a> · <a href="mailto:hello@aivanta.example">Contact</a></p>
+</footer>
+
+<script>
+function filterTools(){
+const q=document.getElementById('search').value.toLowerCase();
+let count=0;
+document.querySelectorAll('.card').forEach(card=>{
+const show=card.innerText.toLowerCase().includes(q);
+card.style.display=show?'block':'none';
+if(show)count++;
+});
+document.getElementById('empty').style.display=count?'none':'block';
+}
+</script>
+</body>
+</html>
