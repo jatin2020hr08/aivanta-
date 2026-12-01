@@ -4,180 +4,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Aivanta helps you discover useful AI tools for images, writing, videos, presentations and more.">
+<meta name="description" content="Discover useful AI tools for images, writing, videos, presentations and productivity.">
 <title>Aivanta - Discover AI Tools</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #0b1020;
-  color: white;
-}
-
-header {
-  padding: 22px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #111a30;
-  border-bottom: 1px solid #26324b;
-}
-
-.logo {
-  font-size: 27px;
-  font-weight: bold;
-  color: #8b9cff;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-}
-
-.hero {
-  text-align: center;
-  padding: 65px 20px 45px;
-}
-
-.hero h1 {
-  font-size: 42px;
-  margin-bottom: 15px;
-}
-
-.hero h1 span {
-  color: #8b9cff;
-}
-
-.hero p {
-  color: #b7c1d8;
-  font-size: 16px;
-  line-height: 1.6;
-}
-
-.search-box {
-  margin: 28px auto;
-  max-width: 550px;
-}
-
-.search-box input {
-  width: 100%;
-  padding: 16px;
-  border: 1px solid #344363;
-  border-radius: 10px;
-  background: #17223a;
-  color: white;
-  font-size: 16px;
-  outline: none;
-}
-
-.section {
-  padding: 25px 7% 60px;
-}
-
-.section-title {
-  font-size: 27px;
-  margin-bottom: 25px;
-}
-
-.tools-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.card {
-  background: #141f36;
-  border: 1px solid #293957;
-  padding: 24px;
-  border-radius: 15px;
-  text-decoration: none;
-  color: white;
-  transition: 0.25s;
-  display: block;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  border-color: #8b9cff;
-  background: #1b2945;
-}
-
-.emoji {
-  font-size: 35px;
-  margin-bottom: 15px;
-}
-
-.card h3 {
-  font-size: 19px;
-  margin-bottom: 10px;
-}
-
-.card p {
-  color: #b7c1d8;
-  font-size: 14px;
-  line-height: 1.5;
-  margin-bottom: 17px;
-}
-
-.tag {
-  display: inline-block;
-  background: #26375b;
-  color: #aab8ff;
-  padding: 6px 11px;
-  border-radius: 20px;
-  font-size: 12px;
-}
-
-.about {
-  padding: 45px 7%;
-  background: #111a30;
-  text-align: center;
-}
-
-.about p {
-  color: #b7c1d8;
-  line-height: 1.7;
-  max-width: 650px;
-  margin: 15px auto 0;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #aab4ca;
-  font-size: 14px;
-}
-
-footer a {
-  color: #aab8ff;
-  text-decoration: none;
-}
-
-@media(max-width:600px) {
-  .hero h1 {
-    font-size: 32px;
-  }
-
-  header {
-    padding: 18px 5%;
-  }
-
-  nav a {
-    margin-left: 10px;
-    font-size: 13px;
-  }
-
-  .section {
-    padding-left: 5%;
-    padding-right: 5%;
-  }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#0b1020;color:white}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#111a30;border-bottom:1px solid #26324b;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;font-weight:bold;color:#8b9cff}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a,footer a{color:#c2ccff;text-decoration:none}
+nav a:hover,footer a:hover{text-decoration:underline}
+.hero{text-align:center;padding:65px 20px 45px}
+.hero h1{font-size:42px;margin-bottom:15px}
+.hero h1 span{color:#8b9cff}
+.hero p{color:#b7c1d8;line-height:1.6}
+.search-box{margin:28px auto;max-width:550px}
+.search-box input{width:100%;padding:16px;border:1px solid #344363;border-radius:10px;background:#17223a;color:white;font-size:16px}
+.section{padding:25px 7% 55px}
+.section-title{font-size:27px;margin-bottom:25px}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#141f36;border:1px solid #293957;padding:24px;border-radius:15px;text-decoration:none;color:white;transition:.25s;display:block}
+.card:hover{transform:translateY(-5px);border-color:#8b9cff;background:#1b2945}
+.emoji{font-size:35px;margin-bottom:15px}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{color:#b7c1d8;font-size:14px;line-height:1.5;margin-bottom:17px}
+.tag{display:inline-block;background:#26375b;color:#aab8ff;padding:6px 11px;border-radius:20px;font-size:12px}
+.about,.legal{padding:45px 7%;background:#111a30;border-top:1px solid #26324b}
+.legal{background:#0e172a}
+.legal h2{font-size:27px;margin-bottom:18px}
+.legal h3{margin:22px 0 9px;color:#aab8ff}
+.legal p,.about p{color:#c0c9dc;line-height:1.8;margin:10px 0}
+.legal a{color:#aab8ff}
+footer{text-align:center;padding:28px 15px;color:#aab4ca;font-size:14px;background:#080d19}
+.footer-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:15px}
+@media(max-width:600px){
+.hero h1{font-size:32px}
+header{padding:18px 5%}
+.section{padding-left:5%;padding-right:5%}
 }
 </style>
 </head>
@@ -189,164 +53,186 @@ footer a {
   <nav>
     <a href="#tools">Tools</a>
     <a href="#about">About</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#terms">Terms</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <section class="hero">
   <h1>Discover the Best <span>AI Tools</span></h1>
   <p>Explore useful AI tools for images, writing, videos, learning and productivity.</p>
-
   <div class="search-box">
-    <input
-      type="text"
-      id="search"
-      placeholder="Search AI tools..."
-      oninput="filterTools()"
-    >
+    <input type="text" id="search" placeholder="Search AI tools..." oninput="filterTools()">
   </div>
 </section>
 
 <section class="section" id="tools">
-  <h2 class="section-title">Explore AI Tools</h2>
+<h2 class="section-title">Explore AI Tools</h2>
 
-  <div class="tools-grid" id="toolsGrid">
+<div class="tools-grid" id="toolsGrid">
 
-    <!-- Existing AI tools -->
+<a class="card" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">🤖</div><h3>ChatGPT</h3>
+<p>AI assistant for questions, ideas and writing.</p><span class="tag">AI Assistant</span>
+</a>
 
-    <a class="card" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">🤖</div>
-      <h3>ChatGPT</h3>
-      <p>AI assistant for questions, ideas and writing.</p>
-      <span class="tag">AI Assistant</span>
-    </a>
+<a class="card" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">✨</div><h3>Google Gemini</h3>
+<p>Explore Google's AI assistant.</p><span class="tag">AI Assistant</span>
+</a>
 
-    <a class="card" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">✨</div>
-      <h3>Google Gemini</h3>
-      <p>Explore Google's AI assistant.</p>
-      <span class="tag">AI Assistant</span>
-    </a>
+<a class="card" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">🎨</div><h3>Canva</h3>
+<p>Create designs, graphics and presentations.</p><span class="tag">Design</span>
+</a>
 
-    <a class="card" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">🎨</div>
-      <h3>Canva</h3>
-      <p>Create designs, graphics and presentations.</p>
-      <span class="tag">Design</span>
-    </a>
+<a class="card" href="https://www.grammarly.com/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">📝</div><h3>Grammarly</h3>
+<p>Improve grammar and writing clarity.</p><span class="tag">Writing</span>
+</a>
 
-    <a class="card" href="https://www.grammarly.com/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">📝</div>
-      <h3>Grammarly</h3>
-      <p>Improve grammar and writing clarity.</p>
-      <span class="tag">Writing</span>
-    </a>
+<a class="card" href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">🔎</div><h3>Perplexity</h3>
+<p>Explore AI-powered answers and research.</p><span class="tag">Research</span>
+</a>
 
-    <a class="card" href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">🔎</div>
-      <h3>Perplexity</h3>
-      <p>Explore AI-powered answers and research.</p>
-      <span class="tag">Research</span>
-    </a>
+<a class="card" href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">💡</div><h3>Microsoft Copilot</h3>
+<p>Get help with everyday tasks and ideas.</p><span class="tag">AI Assistant</span>
+</a>
 
-    <a class="card" href="https://copilot.microsoft.com/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">💡</div>
-      <h3>Microsoft Copilot</h3>
-      <p>Get help with everyday tasks and ideas.</p>
-      <span class="tag">AI Assistant</span>
-    </a>
+<a class="card" href="https://designer.microsoft.com/image-creator" target="_blank" rel="noopener noreferrer">
+<div class="emoji">🖼️</div><h3>AI Image Generator</h3>
+<p>Create images from text descriptions.</p><span class="tag">Image Generator</span>
+</a>
 
-    <!-- Six additional tools -->
+<a class="card" href="https://www.canva.com/logos/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">🌟</div><h3>AI Logo Maker</h3>
+<p>Explore tools to create logo designs.</p><span class="tag">Logo Design</span>
+</a>
 
-    <a class="card" href="https://designer.microsoft.com/image-creator" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">🖼️</div>
-      <h3>AI Image Generator</h3>
-      <p>Create images from text descriptions.</p>
-      <span class="tag">Image Generator</span>
-    </a>
+<a class="card" href="https://www.canva.com/ai-video-generator/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">🎬</div><h3>AI Video Generator</h3>
+<p>Explore AI-assisted video creation.</p><span class="tag">Video</span>
+</a>
 
-    <a class="card" href="https://www.canva.com/logos/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">🌟</div>
-      <h3>AI Logo Maker</h3>
-      <p>Explore tools to create logo designs.</p>
-      <span class="tag">Logo Design</span>
-    </a>
+<a class="card" href="https://gamma.app/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">📊</div><h3>AI Presentation Maker</h3>
+<p>Build presentations with AI assistance.</p><span class="tag">Presentation</span>
+</a>
 
-    <a class="card" href="https://www.canva.com/ai-video-generator/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">🎬</div>
-      <h3>AI Video Generator</h3>
-      <p>Explore AI-assisted video creation.</p>
-      <span class="tag">Video</span>
-    </a>
+<a class="card" href="https://www.deepl.com/translator" target="_blank" rel="noopener noreferrer">
+<div class="emoji">🌍</div><h3>AI Translator</h3>
+<p>Translate text between languages.</p><span class="tag">Translation</span>
+</a>
 
-    <a class="card" href="https://gamma.app/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">📊</div>
-      <h3>AI Presentation Maker</h3>
-      <p>Build presentations with AI assistance.</p>
-      <span class="tag">Presentation</span>
-    </a>
+<a class="card" href="https://firefly.adobe.com/" target="_blank" rel="noopener noreferrer">
+<div class="emoji">✍️</div><h3>AI Creative Studio</h3>
+<p>Explore AI tools for creative projects.</p><span class="tag">Creative AI</span>
+</a>
 
-    <a class="card" href="https://www.deepl.com/translator" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">🌍</div>
-      <h3>AI Translator</h3>
-      <p>Translate text between languages.</p>
-      <span class="tag">Translation</span>
-    </a>
+<a class="card" href="https://www.adobe.com/acrobat/online.html" target="_blank" rel="noopener noreferrer">
+<div class="emoji">📄</div><h3>AI PDF Tools</h3>
+<p>Explore online tools for PDF documents.</p><span class="tag">PDF</span>
+</a>
 
-    <a class="card" href="https://firefly.adobe.com/" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">✍️</div>
-      <h3>AI Creative Studio</h3>
-      <p>Explore AI tools for creative projects.</p>
-      <span class="tag">Creative AI</span>
-    </a>
+</div>
 
-    <a class="card" href="https://www.adobe.com/acrobat/online.html" target="_blank" rel="noopener noreferrer">
-      <div class="emoji">📄</div>
-      <h3>AI PDF Tools</h3>
-      <p>Explore online tools for PDF documents.</p>
-      <span class="tag">PDF</span>
-    </a>
-
-  </div>
-
-  <p id="empty" style="display:none;text-align:center;margin-top:25px;color:#b7c1d8">
-    No tools found.
-  </p>
+<p id="empty" style="display:none;text-align:center;margin-top:25px;color:#b7c1d8">No tools found.</p>
 </section>
 
 <section class="about" id="about">
-  <h2 class="section-title">About Aivanta</h2>
-  <p>
-    Aivanta is a platform designed to help people discover useful
-    artificial intelligence tools in one convenient place.
-    Explore tools for creativity, learning and productivity.
-  </p>
+<h2 class="section-title">About Aivanta</h2>
+<p>Aivanta helps visitors discover useful artificial intelligence tools in one convenient place. Explore tools for creativity, learning and productivity.</p>
+</section>
+
+<section class="legal" id="privacy">
+<h2>Privacy Policy</h2>
+<p><strong>Last updated: December 1, 2026</strong></p>
+<p>Welcome to Aivanta. This Privacy Policy explains how this website handles information when you visit it.</p>
+
+<h3>Information collected</h3>
+<p>Aivanta does not currently ask visitors to create accounts or submit personal information through this website. The website search feature works within your browser.</p>
+<p>Our website hosting provider may process technical information, such as connection data, to operate and protect the website.</p>
+
+<h3>Third-party websites</h3>
+<p>Aivanta links to external services. When you visit those services, they may collect information according to their own privacy policies. Aivanta does not control their data practices.</p>
+
+<h3>Cookies</h3>
+<p>Aivanta does not intentionally set advertising or analytics cookies through the current website code. Hosting providers or external services may use their own technologies.</p>
+
+<h3>Children's privacy</h3>
+<p>Visitors should avoid sharing sensitive personal information on external websites. Parents or guardians should help younger visitors choose suitable online services.</p>
+
+<h3>Policy updates</h3>
+<p>We may update this Privacy Policy when website features or practices change.</p>
+</section>
+
+<section class="legal" id="terms">
+<h2>Terms &amp; Conditions</h2>
+<p><strong>Last updated: December 1, 2026</strong></p>
+
+<h3>Using Aivanta</h3>
+<p>By using this website, you agree to use it lawfully and responsibly.</p>
+
+<h3>External services</h3>
+<p>Aivanta provides links to third-party AI tools. These services are operated by other companies and have their own rules, prices, availability and terms.</p>
+
+<h3>No guarantees</h3>
+<p>We aim to provide useful and accurate information, but we do not guarantee that every external tool will always work, remain free or be available.</p>
+
+<h3>Changes</h3>
+<p>We may change website content, links or features at any time.</p>
+
+<h3>Responsible use</h3>
+<p>Visitors are responsible for checking the rules and permissions of each external service before using it.</p>
+</section>
+
+<section class="legal" id="disclaimer">
+<h2>Disclaimer</h2>
+<p><strong>Last updated: December 1, 2026</strong></p>
+<p>Aivanta is an independent AI tools discovery website. It is not officially affiliated with, sponsored by or endorsed by the third-party services linked on this website.</p>
+<p>All third-party names, logos and services belong to their respective owners.</p>
+<p>We do not operate or control the external AI tools. Their features, pricing, age requirements and availability may change. Please check each provider's official website for current information.</p>
+<p>Information on Aivanta is provided for general informational purposes and is not a guarantee of any particular result.</p>
+</section>
+
+<section class="legal" id="contact">
+<h2>Contact Us</h2>
+<p>Have a question, suggestion or correction? Contact Aivanta by email.</p>
+<p>Email: <a href="mailto:jatin2020hr08@gmail.com">jatin2020hr08@gmail.com</a></p>
+<p>We welcome feedback about our website and listed tools.</p>
 </section>
 
 <footer>
-  <p>© 2026 Aivanta. All rights reserved.</p>
-  <p style="margin-top:12px">
-    <a href="#about">About</a> ·
-    <a href="mailto:hello@aivanta.example">Contact</a>
-  </p>
+<p>© 2026 Aivanta. All rights reserved.</p>
+<div class="footer-links">
+<a href="#about">About</a>
+<a href="#privacy">Privacy Policy</a>
+<a href="#terms">Terms &amp; Conditions</a>
+<a href="#disclaimer">Disclaimer</a>
+<a href="#contact">Contact Us</a>
+</div>
 </footer>
 
 <script>
-function filterTools() {
-  const query = document.getElementById("search").value.toLowerCase();
-  const cards = document.querySelectorAll(".card");
-  let count = 0;
-
-  cards.forEach(card => {
-    const matches = card.innerText.toLowerCase().includes(query);
-    card.style.display = matches ? "block" : "none";
-    if (matches) count++;
-  });
-
-  document.getElementById("empty").style.display =
-    count === 0 ? "block" : "none";
+function filterTools(){
+ const query=document.getElementById("search").value.toLowerCase();
+ const cards=document.querySelectorAll(".card");
+ let count=0;
+ cards.forEach(card=>{
+   const matches=card.innerText.toLowerCase().includes(query);
+   card.style.display=matches?"block":"none";
+   if(matches) count++;
+ });
+ document.getElementById("empty").style.display=count===0?"block":"none";
 }
 </script>
 
 </body>
-  </html>
-        
+</html>
+
+
+      
+    
