@@ -1,0 +1,788 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore practical AI guides, tutorials and tips for students, creators and businesses. Learn how to use AI tools responsibly with Aivanta.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aivanta-ap0.pages.dev/ai-guides.html">
+  <title>AI Guides & Tutorials | Aivanta</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #20243a;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #10172d;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #70a5ff;
+      text-decoration: none;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #70a5ff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 20px;
+      background: linear-gradient(135deg, #10172d, #273e78);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 46px);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #dce6ff;
+    }
+
+    .container {
+      max-width: 1050px;
+      margin: auto;
+      padding: 35px 18px;
+    }
+
+    .search {
+      display: block;
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto 35px;
+      padding: 15px;
+      border: 1px solid #d8deeb;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .intro h2 {
+      font-size: 27px;
+      margin-bottom: 8px;
+    }
+
+    .guide-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .guide-card {
+      display: block;
+      padding: 22px;
+      background: white;
+      border: 1px solid #e5e9f2;
+      border-radius: 13px;
+      text-decoration: none;
+      color: #20243a;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .guide-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 25px #17264b12;
+    }
+
+    .guide-card span {
+      font-size: 27px;
+    }
+
+    .guide-card h3 {
+      margin: 9px 0;
+      font-size: 18px;
+    }
+
+    .guide-card p {
+      font-size: 14px;
+      color: #626b80;
+    }
+
+    .article {
+      background: white;
+      padding: 28px;
+      margin: 25px 0;
+      border-radius: 13px;
+      border: 1px solid #e5e9f2;
+      scroll-margin-top: 20px;
+    }
+
+    .article h2 {
+      color: #1d3470;
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .article h3 {
+      margin: 18px 0 7px;
+      color: #263d78;
+      font-size: 18px;
+    }
+
+    .article p {
+      margin-bottom: 12px;
+      color: #4d566c;
+    }
+
+    .article ul,
+    .article ol {
+      padding-left: 23px;
+      margin: 10px 0 17px;
+      color: #4d566c;
+    }
+
+    .article li {
+      margin-bottom: 7px;
+    }
+
+    .tool-link {
+      color: #245bc4;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .tool-link:hover {
+      text-decoration: underline;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 12px;
+      color: #245bc4;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .note {
+      background: #eef3ff;
+      padding: 15px;
+      border-left: 4px solid #477ce0;
+      border-radius: 6px;
+      margin: 16px 0;
+      color: #34466e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      background: #10172d;
+      color: white;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #9bbcff;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    @media(max-width:600px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
+
+      .article {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="/">Aivanta</a>
+  <nav>
+    <a href="/">Home</a>
+    <a href="#guides">AI Guides</a>
+    <a href="#about-guides">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Explore AI Guides</h1>
+  <p>
+    Learn about artificial intelligence through practical,
+    beginner-friendly tutorials, explanations and useful tips.
+  </p>
+</section>
+
+<main class="container">
+
+  <section class="intro" id="guides">
+    <h2>Learn AI Step by Step</h2>
+    <p>Explore our collection of practical AI learning guides.</p>
+  </section>
+
+  <input
+    type="search"
+    class="search"
+    id="guideSearch"
+    placeholder="Search AI guides..."
+    aria-label="Search AI guides"
+  >
+
+  <section class="guide-list" id="guideList">
+
+    <a class="guide-card" href="#guide1">
+      <span>🎓</span>
+      <h3>1. AI Tools for Students</h3>
+      <p>Learn how students can use AI for studying and research.</p>
+    </a>
+
+    <a class="guide-card" href="#guide2">
+      <span>💬</span>
+      <h3>2. How to Use ChatGPT</h3>
+      <p>A beginner's guide to asking better questions.</p>
+    </a>
+
+    <a class="guide-card" href="#guide3">
+      <span>🎨</span>
+      <h3>3. AI Image Generators</h3>
+      <p>Understand how text-to-image tools work.</p>
+    </a>
+
+    <a class="guide-card" href="#guide4">
+      <span>📹</span>
+      <h3>4. AI Tools for YouTube Creators</h3>
+      <p>Explore AI-assisted video planning and production.</p>
+    </a>
+
+    <a class="guide-card" href="#guide5">
+      <span>📊</span>
+      <h3>5. AI Presentation Tools</h3>
+      <p>Learn how AI can help organize presentations.</p>
+    </a>
+
+    <a class="guide-card" href="#guide6">
+      <span>✍️</span>
+      <h3>6. AI Writing Tools</h3>
+      <p>Explore writing assistants and editing features.</p>
+    </a>
+
+    <a class="guide-card" href="#guide7">
+      <span>🎬</span>
+      <h3>7. AI Video Generators</h3>
+      <p>Discover text-to-video and editing workflows.</p>
+    </a>
+
+    <a class="guide-card" href="#guide8">
+      <span>⚡</span>
+      <h3>8. AI Productivity Tools</h3>
+      <p>Learn how AI can help organize everyday tasks.</p>
+    </a>
+
+    <a class="guide-card" href="#guide9">
+      <span>🔒</span>
+      <h3>9. Using AI Safely</h3>
+      <p>Understand privacy, accuracy and responsible AI use.</p>
+    </a>
+
+    <a class="guide-card" href="#guide10">
+      <span>💼</span>
+      <h3>10. AI Tools for Small Businesses</h3>
+      <p>Explore practical ways businesses can use AI.</p>
+    </a>
+
+  </section>
+
+  <p id="noResults" style="display:none;text-align:center;margin:25px;">
+    No matching guides found. Try another search.
+  </p>
+
+  <section class="article" id="guide1">
+    <h2>1. Best AI Tools for Students</h2>
+
+    <p>
+      Artificial intelligence can support students with learning,
+      organizing ideas and understanding difficult topics.
+      It works best as a learning assistant rather than a replacement
+      for studying.
+    </p>
+
+    <h3>How students can use AI</h3>
+    <ul>
+      <li>Ask for simple explanations of difficult concepts.</li>
+      <li>Create practice questions for revision.</li>
+      <li>Organize notes into useful study outlines.</li>
+      <li>Check grammar and improve writing clarity.</li>
+      <li>Explore additional examples of a topic.</li>
+    </ul>
+
+    <h3>Examples of useful tools</h3>
+    <ul>
+      <li><a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> – explanations and brainstorming.</li>
+      <li><a class="tool-link" href="https://gemini.google.com/" target="_blank" rel="noopener">Google Gemini</a> – AI assistance and research support.</li>
+      <li><a class="tool-link" href="https://www.grammarly.com/" target="_blank" rel="noopener">Grammarly</a> – writing and grammar support.</li>
+    </ul>
+
+    <h3>Study smarter with AI</h3>
+    <p>
+      Start by asking a specific question. For example:
+      "Explain photosynthesis in simple language and give me
+      five practice questions."
+    </p>
+
+    <div class="note">
+      Always check important answers with your textbook or a
+      trusted educational source. AI can sometimes provide incorrect information.
+    </div>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide2">
+    <h2>2. How to Use ChatGPT: A Beginner's Guide</h2>
+
+    <p>
+      ChatGPT is an AI assistant that responds to questions and
+      instructions using natural language. You can use it to
+      brainstorm, learn, plan and draft ideas.
+    </p>
+
+    <h3>How to get started</h3>
+    <ol>
+      <li>Visit <a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>.</li>
+      <li>Sign in or follow the available access instructions.</li>
+      <li>Type a clear question in the message box.</li>
+      <li>Read the response and ask follow-up questions.</li>
+      <li>Check important information before using it.</li>
+    </ol>
+
+    <h3>How to write a useful prompt</h3>
+    <p>
+      A useful prompt explains what you need, the context and
+      the format you prefer.
+    </p>
+
+    <div class="note">
+      Example prompt: "Explain the water cycle for a beginner.
+      Use five simple steps and include one everyday example."
+    </div>
+
+    <h3>Common mistakes to avoid</h3>
+    <ul>
+      <li>Asking unclear or overly broad questions.</li>
+      <li>Assuming every answer is automatically correct.</li>
+      <li>Sharing passwords or private personal information.</li>
+      <li>Submitting AI-generated work without understanding it.</li>
+    </ul>
+
+    <p>
+      Treat ChatGPT as a helpful assistant. Your own judgment
+      and understanding remain important.
+    </p>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide3">
+    <h2>3. Best AI Image Generators: A Beginner's Guide</h2>
+
+    <p>
+      AI image generators create pictures from written descriptions,
+      often called prompts. They can help with creative concepts,
+      illustrations and design inspiration.
+    </p>
+
+    <h3>Examples of image tools</h3>
+    <ul>
+      <li><a class="tool-link" href="https://designer.microsoft.com/" target="_blank" rel="noopener">Microsoft Designer</a></li>
+      <li><a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a></li>
+      <li><a class="tool-link" href="https://firefly.adobe.com/" target="_blank" rel="noopener">Adobe Firefly</a></li>
+    </ul>
+
+    <h3>How text-to-image generation works</h3>
+    <ol>
+      <li>Choose an image-generation tool.</li>
+      <li>Describe the subject you want to illustrate.</li>
+      <li>Add details about the setting and visual style.</li>
+      <li>Generate an image and review the result.</li>
+      <li>Make changes to the prompt if necessary.</li>
+    </ol>
+
+    <h3>Example image prompt</h3>
+    <div class="note">
+      "A small wooden house beside a quiet lake,
+      green mountains in the background, soft morning light,
+      colorful digital illustration."
+    </div>
+
+    <p>
+      Check the tool's usage rights and terms before using
+      generated images commercially. Some tools may have
+      usage limits or paid features.
+    </p>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide4">
+    <h2>4. Best AI Tools for YouTube Creators</h2>
+
+    <p>
+      Creating videos involves planning, writing, editing,
+      designing thumbnails and organizing content.
+      AI tools can assist with several of these tasks.
+    </p>
+
+    <h3>Useful creator workflows</h3>
+    <ul>
+      <li>Brainstorm video topics and series ideas.</li>
+      <li>Prepare an outline before recording.</li>
+      <li>Draft titles and descriptions for review.</li>
+      <li>Create visual concepts and thumbnail ideas.</li>
+      <li>Generate captions and review their accuracy.</li>
+    </ul>
+
+    <h3>Tools to explore</h3>
+    <ul>
+      <li><a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> – ideas and scripts.</li>
+      <li><a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a> – thumbnails and graphic design.</li>
+      <li><a class="tool-link" href="https://www.capcut.com/" target="_blank" rel="noopener">CapCut</a> – video editing features.</li>
+    </ul>
+
+    <h3>A simple workflow</h3>
+    <p>
+      Begin with an original idea, prepare a short outline,
+      record or create your footage, edit carefully and review
+      the final video before publishing.
+    </p>
+
+    <div class="note">
+      Make sure you have permission to use music, footage,
+      images and other copyrighted material in your videos.
+    </div>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide5">
+    <h2>5. How to Use AI Presentation Tools</h2>
+
+    <p>
+      AI presentation tools can help turn an idea or outline
+      into a structured slide presentation. They can save time
+      during the early planning stage.
+    </p>
+
+    <h3>Examples of tools</h3>
+    <ul>
+      <li><a class="tool-link" href="https://gamma.app/" target="_blank" rel="noopener">Gamma</a></li>
+      <li><a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a></li>
+      <li><a class="tool-link" href="https://powerpoint.cloud.microsoft/" target="_blank" rel="noopener">Microsoft PowerPoint</a></li>
+    </ul>
+
+    <h3>Steps to create a presentation</h3>
+    <ol>
+      <li>Choose a clear presentation topic.</li>
+      <li>Write down the main points you want to explain.</li>
+      <li>Enter your topic or outline into the tool.</li>
+      <li>Review the suggested slide structure.</li>
+      <li>Check facts, images and spelling.</li>
+      <li>Make the final design your own.</li>
+    </ol>
+
+    <h3>Tips for better slides</h3>
+    <p>
+      Keep each slide focused on one main idea. Use readable
+      text, relevant visuals and a consistent design.
+      Avoid overcrowding slides with long paragraphs.
+    </p>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide6">
+    <h2>6. Best AI Writing Tools</h2>
+
+    <p>
+      AI writing assistants can help people organize thoughts,
+      improve sentence clarity and find grammar mistakes.
+      They are useful for drafting and editing.
+    </p>
+
+    <h3>Examples of writing tools</h3>
+    <ul>
+      <li><a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> – brainstorming and drafting.</li>
+      <li><a class="tool-link" href="https://www.grammarly.com/" target="_blank" rel="noopener">Grammarly</a> – grammar and writing suggestions.</li>
+      <li><a class="tool-link" href="https://www.deepl.com/write" target="_blank" rel="noopener">DeepL Write</a> – writing and phrasing assistance.</li>
+    </ul>
+
+    <h3>What can writing assistants help with?</h3>
+    <ul>
+      <li>Checking spelling and grammar.</li>
+      <li>Improving sentence structure.</li>
+      <li>Creating outlines for articles.</li>
+      <li>Finding alternative ways to express an idea.</li>
+      <li>Making long explanations easier to understand.</li>
+    </ul>
+
+    <h3>Use AI writing responsibly</h3>
+    <p>
+      Read every suggestion carefully. Keep your own voice,
+      verify factual claims and follow the rules of your school
+      or workplace when using writing assistants.
+    </p>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide7">
+    <h2>7. AI Video Generators: Beginner's Guide</h2>
+
+    <p>
+      AI video generators use prompts, images or other inputs
+      to help create video clips. Different tools offer
+      different editing and generation features.
+    </p>
+
+    <h3>Common types of AI video features</h3>
+    <ul>
+      <li>Text-to-video generation.</li>
+      <li>Image animation.</li>
+      <li>Automatic captions.</li>
+      <li>AI-assisted editing.</li>
+      <li>Voice and narration tools.</li>
+    </ul>
+
+    <h3>Tools to explore</h3>
+    <ul>
+      <li><a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a></li>
+      <li><a class="tool-link" href="https://www.capcut.com/" target="_blank" rel="noopener">CapCut</a></li>
+      <li><a class="tool-link" href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener">Adobe Firefly</a></li>
+    </ul>
+
+    <h3>Tips for creating better videos</h3>
+    <p>
+      Start with a short script and divide it into scenes.
+      Describe each scene clearly, review generated footage
+      and edit the result so the video communicates one
+      clear message.
+    </p>
+
+    <div class="note">
+      Features, export limits and pricing can vary by tool
+      and may change. Check the official website before use.
+    </div>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide8">
+    <h2>8. Best AI Tools for Productivity</h2>
+
+    <p>
+      Productivity tools help people organize tasks, manage
+      information and plan their work. AI features can make
+      some of these activities easier.
+    </p>
+
+    <h3>Useful ways to use AI</h3>
+    <ul>
+      <li>Turn a large project into smaller tasks.</li>
+      <li>Summarize notes and organize key points.</li>
+      <li>Prepare meeting or study agendas.</li>
+      <li>Draft checklists and project plans.</li>
+      <li>Brainstorm solutions to everyday problems.</li>
+    </ul>
+
+    <h3>Tools to explore</h3>
+    <ul>
+      <li><a class="tool-link" href="https://www.notion.com/" target="_blank" rel="noopener">Notion</a> – notes and organization.</li>
+      <li><a class="tool-link" href="https://copilot.microsoft.com/" target="_blank" rel="noopener">Microsoft Copilot</a> – AI assistance.</li>
+      <li><a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> – planning and brainstorming.</li>
+    </ul>
+
+    <h3>Example productivity prompt</h3>
+    <div class="note">
+      "Create a simple weekly project plan with five tasks,
+      estimated completion times and a checklist."
+    </div>
+
+    <p>
+      Review AI-generated plans and adjust them to your
+      actual schedule and priorities.
+    </p>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide9">
+    <h2>9. How to Use AI Safely and Responsibly</h2>
+
+    <p>
+      AI tools can be helpful, but responsible use is important.
+      Users should understand privacy, accuracy, copyright
+      and the limitations of generated information.
+    </p>
+
+    <h3>Protect your privacy</h3>
+    <ul>
+      <li>Do not share passwords or private account details.</li>
+      <li>Avoid uploading confidential documents.</li>
+      <li>Review the privacy settings of each service.</li>
+      <li>Understand how a service handles submitted data.</li>
+    </ul>
+
+    <h3>Check information carefully</h3>
+    <p>
+      AI systems can make mistakes or present incorrect
+      information confidently. Verify important facts using
+      reliable sources, especially for school, health,
+      financial or legal topics.
+    </p>
+
+    <h3>Respect other people's work</h3>
+    <p>
+      Do not use AI to copy another creator's work or
+      impersonate someone. Check image, music and text
+      usage rights before publishing.
+    </p>
+
+    <h3>Keep human judgment involved</h3>
+    <p>
+      Use AI to explore ideas and assist with tasks,
+      but make important decisions using careful research
+      and your own judgment.
+    </p>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="guide10">
+    <h2>10. AI Tools for Small Businesses</h2>
+
+    <p>
+      Small businesses can explore AI tools for communication,
+      content planning, customer support drafts and organization.
+      The best choice depends on the business's actual needs.
+    </p>
+
+    <h3>Potential uses</h3>
+    <ul>
+      <li>Drafting product descriptions.</li>
+      <li>Creating social media content ideas.</li>
+      <li>Preparing presentation outlines.</li>
+      <li>Organizing frequently asked questions.</li>
+      <li>Creating design concepts and marketing drafts.</li>
+    </ul>
+
+    <h3>Examples of tools</h3>
+    <ul>
+      <li><a class="tool-link" href="https://www.canva.com/" target="_blank" rel="noopener">Canva</a> – design and marketing materials.</li>
+      <li><a class="tool-link" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> – brainstorming and drafting.</li>
+      <li><a class="tool-link" href="https://www.adobe.com/express/" target="_blank" rel="noopener">Adobe Express</a> – creative content.</li>
+    </ul>
+
+    <h3>How to choose a tool</h3>
+    <p>
+      Identify one specific problem first. Compare available
+      features, privacy terms, usage limits and costs.
+      Test the tool with non-confidential information
+      before including it in an important workflow.
+    </p>
+
+    <div class="note">
+      AI can support business activities, but people should
+      review important customer communications, claims and
+      business decisions before using them.
+    </div>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+  <section class="article" id="about-guides">
+    <h2>About Aivanta AI Guides</h2>
+    <p>
+      Aivanta publishes beginner-friendly educational
+      information about artificial intelligence and
+      related digital tools.
+    </p>
+    <p>
+      Our goal is to help readers understand how AI tools
+      work, explore their features and use technology
+      responsibly.
+    </p>
+    <p>
+      Tool names and links are provided for informational
+      purposes. Aivanta is an independent educational
+      website and is not officially affiliated with the
+      companies mentioned above.
+    </p>
+    <a class="back" href="#guides">↑ Back to all guides</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Aivanta. All rights reserved.</p>
+  <p style="margin-top:10px;">
+    <a href="/">Home</a>
+    <a href="/#privacy">Privacy Policy</a>
+    <a href="/#terms">Terms</a>
+    <a href="/#contact">Contact</a>
+  </p>
+</footer>
+
+<script>
+  const searchBox = document.getElementById("guideSearch");
+  const cards = document.querySelectorAll(".guide-card");
+  const noResults = document.getElementById("noResults");
+
+  searchBox.addEventListener("input", function () {
+    const query = this.value.toLowerCase().trim();
+    let visibleCount = 0;
+
+    cards.forEach(function (card) {
+      const matches = card.textContent.toLowerCase().includes(query);
+      card.style.display = matches ? "block" : "none";
+
+      if (matches) visibleCount++;
+    });
+
+    noResults.style.display =
+      visibleCount === 0 ? "block" : "none";
+  });
+</script>
+
+</body>
+</html>
